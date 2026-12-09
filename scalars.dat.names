@@ -1,0 +1,11 @@
+Metadata for SaveScalars file: ./scalars.dat
+Elmer version: 26.2
+Elmer revision: 74f2dfdd6
+Elmer compilation date: 2026-12-03
+Solver input file: test.sif
+File started at: 2026/12/08 04:48:11
+ 
+Variables in columns of matrix: 
+   1: boundary sum: reactionforce 2 over bc topreaction
+   2: max: displacement 2
+   3: max: damage
